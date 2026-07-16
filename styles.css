@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  outline: none;
+}
+
+body {
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.video-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.back-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+  z-index: 5;
+}
+
+#search {
+  padding: 5px 10px;
+  border: 1px solid #cfcece;
+  border-radius: 5px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#search button {
+  background: transparent;
+  cursor: pointer;
+}
+
+#search input {
+  width: 100%;
+  padding: 0 4px;
+  background: transparent;
+  font-size: 12px;
+}
+
+#info-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#info-container #title {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 25px;
+  color: #414141;
+  text-align: center;
+}
+
+#info-container #infos {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+  padding: 5px;
+  border-radius: 10px;
+  margin: 10px 0px;
+  color: #6c6c6c;
+  width: 100%;
+}
+
+#infos #temp-img {
+  height: 40px;
+}
+
+#temp-value,
+.temp-value {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#infos #tem-description {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+#other-infos {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#other-infos .info {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 8px;
+  gap: 10px;
+  background-color: #ffffff;
+  color: #6c6c6c;
+}
+#other-infos .info h2 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+#other-infos .info i {
+  width: 20%;
+  font-size: 20px;
+  text-align: center;
+}
+
+#temp-max-icon {
+  color: rgb(212, 98, 98);
+}
+#temp-min-icon {
+  color: rgb(55, 141, 167);
+}
+
+#humidity-icon {
+  color: rgb(14, 174, 223);
+}
+
+#wind-icon {
+  color: rgb(100, 101, 101);
+}
