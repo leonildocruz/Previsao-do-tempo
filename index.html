@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>App Clima</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" /> -->
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -17,7 +16,7 @@
     <div class="container">
       <form id="search">
         <i class="fa-solid fa-location-dot"></i>
-        <input type="search" name="city name" id="citt-name" placeholder="Digite sua cidade" />
+        <input type="search" name="city name" id="city-name" placeholder="Digite sua cidade" />
         <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
       </form>
 
@@ -25,10 +24,10 @@
         <h1 id="title">Belém, BR</h1>
 
         <div id="infos">
-          <img id="temp-img" src="image/todas-as-estações.jpg"  alt="" />
+          <img id="temp-img" src="http://openweathermap.org/img/wn/04d@2x.png"  alt="" />
           <div>
-            <p id="temp-value">32,1<sup class="temp-value">c°</sup></p>
-            <p id="tem-description">Ensolarado</p>
+            <p id="temp-value"></p>
+            <p id="tem-description"></p>
           </div>
         </div>
 
@@ -37,7 +36,7 @@
             <i id="temp-max-icon" class="fa-solid fa-temperature-high"></i>
             <div>
               <h2>Temp. max</h2>
-              <p id="temp_max">32 <sup>c°</sup></p>
+              <p id="temp_max"></p>
             </div>
           </div>
 
@@ -45,7 +44,7 @@
             <i id="temp-min-icon" class="fa-solid fa-temperature-low"></i>
             <div>
               <h2>Temp. min</h2>
-              <p id="temp_min">32 <sup>c°</sup></p>
+              <p id="temp_min"></p>
             </div>
           </div>
           
@@ -53,7 +52,7 @@
             <i id="humidity-icon" class="fa-solid fa-droplet"></i>
             <div>
               <h2>Humidade</h2>
-              <p id="humidity">50%</sup></p>
+              <p id="humidity"></p>
             </div>
           </div>
 
@@ -61,12 +60,13 @@
             <i id="wind-icon" class="fa-solid fa-wind"></i>
             <div>
               <h2>Vento</h2>
-              <p id="wind">50 km/h</sup></p>
+              <p id="wind"></sup></p>
             </div>
           </div>
         </div>
       </div>
       <div id="alert"></div>
     </div>
+    <script src="scripts.js"></script>
   </body>
 </html>

@@ -70,6 +70,11 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  display: none;
+}
+
+#info-container.show {
+  display: block;
 }
 
 #info-container #title {
@@ -94,7 +99,7 @@ body {
 }
 
 #infos #temp-img {
-  height: 40px;
+  height: 60px;
 }
 
 #temp-value,
@@ -152,4 +157,10 @@ body {
 
 #wind-icon {
   color: rgb(100, 101, 101);
+}
+
+#alert {
+  text-align: center;
+  margin-top: 10px;
+  color: rgb(228, 1, 1);
 }
